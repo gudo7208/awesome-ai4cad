@@ -21,7 +21,7 @@ SURVEY_FILES = [
 ]
 
 EXPECTED = {
-    "readme_entries": 659,
+    "readme_entries": 660,
     "jsonl_dedup_records": 690,
     "jsonl_2024_2026_records": 548,
 }
