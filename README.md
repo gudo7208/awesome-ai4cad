@@ -1,7 +1,7 @@
 <!--
 repo: awesome-ai4cad
 scope: AI methods for Computer-Aided Design (2018-2026)
-catalog_entries: 659
+catalog_entries: 660
 deduplicated_registry_records: 690
 registry_records_2024_2026: 548
 entry_format: "Markdown list item with title, authors, venue/year, and a source link; arXiv links use the identifier as label"
@@ -12,7 +12,7 @@ validation: "python3 scripts/validate_catalog.py"
 
 > A curated catalog of papers, datasets, and resources on AI for Computer-Aided Design.
 
-![Catalog](https://img.shields.io/badge/Catalog-659_entries-blue)
+![Catalog](https://img.shields.io/badge/Catalog-660_entries-blue)
 ![Registry](https://img.shields.io/badge/Registry-690_unique_records-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
@@ -950,6 +950,7 @@ Major datasets and benchmarks used across the AI for CAD research community.
 
 ### Open-Source Tools and Frameworks
 
+- **mesh2cad** — Converts STL meshes of simple mechanical parts into editable parametric CadQuery, OpenSCAD, and FreeCAD code with STEP export, a CLI, and an MCP server. *Emir Mrkaljevic, GitHub 2026*. [[Project](https://github.com/emirmrkaljevic/mesh2cad)]
 - **agentcad (jdilla1277)** — Provides a local build123d CLI and MCP server with STEP export, rendering, geometry metrics, validation, and version comparison. *James Dillard, GitHub 2026*. [[Project](https://github.com/jdilla1277/agentcad)]
 - **AgentCAD (n3r)** — Offers agent-first build123d modeling, validated assemblies, structured execution feedback, a browser UI, and an MCP interface. *n3r contributors, GitHub 2026*. [[Project](https://github.com/n3r/AgentCAD)]
 - **AgentSCAD** — Generates editable OpenSCAD programs from natural language with a local workspace, geometry checks, and STL export. *Kevoyuan contributors, GitHub 2026*. [[Project](https://github.com/Kevoyuan/AgentSCAD)]
@@ -1036,7 +1037,7 @@ This repository intentionally separates three denominators:
 
 | Denominator | Current Count | Source |
 |---|---:|---|
-| Markdown catalog entries | 659 | `README.md` list entries |
+| Markdown catalog entries | 660 | `README.md` list entries |
 | Deduplicated registry records | 690 | `research/papers/*.jsonl` |
 | Registry records dated 2024-2026 | 548 | `research/papers/*.jsonl` |
 
