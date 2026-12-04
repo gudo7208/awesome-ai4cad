@@ -1,7 +1,7 @@
 <!--
 repo: awesome-ai4cad
 scope: AI methods for Computer-Aided Design (2018-2026)
-catalog_entries: 660
+catalog_entries: 661
 deduplicated_registry_records: 690
 registry_records_2024_2026: 548
 entry_format: "Markdown list item with title, authors, venue/year, and a source link; arXiv links use the identifier as label"
@@ -12,7 +12,7 @@ validation: "python3 scripts/validate_catalog.py"
 
 > A curated catalog of papers, datasets, and resources on AI for Computer-Aided Design.
 
-![Catalog](https://img.shields.io/badge/Catalog-660_entries-blue)
+![Catalog](https://img.shields.io/badge/Catalog-661_entries-blue)
 ![Registry](https://img.shields.io/badge/Registry-690_unique_records-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
@@ -932,6 +932,7 @@ Major datasets and benchmarks used across the AI for CAD research community.
 
 ### AI-Native CAD Platforms
 
+- **TypePart** — Text-to-CAD web tool for functional 3D-printable parts in which a language model writes a parametric part specification (not code), an OpenCascade kernel builds the B-rep solid, and the finished solid is measured against the requested dimensions with each requirement marked as checked or not checked; exports STL and STEP; generated parts require human review. *TypePart, Technical Platform 2026*. [[Product](https://typepart.com/)]
 - **MST AI Engineer** — Generates native, editable SOLIDWORKS 3D assemblies from P&ID gas-line diagrams using PDM-approved parts and customer equipment rules, starting with semiconductor gas equipment; also offers 2D-drawing-to-3D-model and layout and connection modules. *MST, Technical Platform 2026*. [[Product](https://mst-us.ai/?source=awesome-ai4cad)]
 - **ClassCAD.ai** — Connects agents through MCP, scripts, skills, and rendering to a headless CAD engine with parametric history, geometric checks, and plan-dependent STEP export. *AWV Informatik, Technical Platform 2026*. [[Product](https://classcad.ai/)] [[Project](https://github.com/awv-informatik/classcad-ai)]
 - **Motif Design: Agent-Native BIM Modeling** — Embeds agents in a collaborative BIM model for parametric content generation, model editing, and documentation, with team-mediated access. *Motif, Technical Platform 2026*. [[Product](https://motif.io/design/ai)] [[Access](https://help.motif.io/articles/5348679184-motif-design-what-it-is-and-how-to-get-access)]
@@ -1037,7 +1038,7 @@ This repository intentionally separates three denominators:
 
 | Denominator | Current Count | Source |
 |---|---:|---|
-| Markdown catalog entries | 660 | `README.md` list entries |
+| Markdown catalog entries | 661 | `README.md` list entries |
 | Deduplicated registry records | 690 | `research/papers/*.jsonl` |
 | Registry records dated 2024-2026 | 548 | `research/papers/*.jsonl` |
 
