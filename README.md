@@ -947,6 +947,7 @@ Major datasets and benchmarks used across the AI for CAD research community.
 - **Zoo Design Studio and Zookeeper** — Creates, inspects, and edits parametric KCL/B-rep models through a conversational agent with geometry tools; KCL 3 improves modeling operations, while assembly constraints remain roadmap work. *Zoo, Technical Platform 2026*. [[Product](https://zoo.dev/zookeeper)] [[Research](https://zoo.dev/research/zookeeper)] [[Release](https://zoo.dev/blog/kcl-3)]
 - **MecAgent V2: AI Copilot for Mechanical CAD Software Automation** — Builds and edits native SOLIDWORKS feature trees from specifications or STEP files, supports assembly-context work, and runs drawing tasks in the background. *MecAgent, Technical Platform 2026*. [[Product](https://mecagent.com/user-guide)] [[Release](https://mecagent.com/release)]
 - **Luminary Cloud: Physics AI Factory for Real-Time Engineering Simulation** — Delivers GPU-accelerated physics simulation for real-time engineering design exploration. *Luminary Cloud, Technical Platform 2024*.
+- **Mint Modeler** — Generates and revises 3D GLB assets from prompts or images via web workspace, REST API (`https://api.mint.gg/openapi.json`), hosted remote MCP server (`https://mcp.mint.gg/mcp`), and Blender add-on, alongside an 8,573+ free CC0 1.0 3D model library. *Mint, Technical Platform 2026*. [[Product](https://mint.gg/)] [[Docs](https://docs.mint.gg)] [[Catalog](https://mint.gg/free-3d-models)]
 
 ### Open-Source Tools and Frameworks
 
