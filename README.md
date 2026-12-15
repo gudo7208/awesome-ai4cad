@@ -1,7 +1,7 @@
 <!--
 repo: awesome-ai4cad
 scope: AI methods for Computer-Aided Design (2018-2026)
-catalog_entries: 660
+catalog_entries: 663
 deduplicated_registry_records: 690
 registry_records_2024_2026: 548
 entry_format: "Markdown list item with title, authors, venue/year, and a source link; arXiv links use the identifier as label"
@@ -12,7 +12,7 @@ validation: "python3 scripts/validate_catalog.py"
 
 > A curated catalog of papers, datasets, and resources on AI for Computer-Aided Design.
 
-![Catalog](https://img.shields.io/badge/Catalog-660_entries-blue)
+![Catalog](https://img.shields.io/badge/Catalog-663_entries-blue)
 ![Registry](https://img.shields.io/badge/Registry-690_unique_records-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
@@ -947,7 +947,7 @@ Major datasets and benchmarks used across the AI for CAD research community.
 - **Zoo Design Studio and Zookeeper** — Creates, inspects, and edits parametric KCL/B-rep models through a conversational agent with geometry tools; KCL 3 improves modeling operations, while assembly constraints remain roadmap work. *Zoo, Technical Platform 2026*. [[Product](https://zoo.dev/zookeeper)] [[Research](https://zoo.dev/research/zookeeper)] [[Release](https://zoo.dev/blog/kcl-3)]
 - **MecAgent V2: AI Copilot for Mechanical CAD Software Automation** — Builds and edits native SOLIDWORKS feature trees from specifications or STEP files, supports assembly-context work, and runs drawing tasks in the background. *MecAgent, Technical Platform 2026*. [[Product](https://mecagent.com/user-guide)] [[Release](https://mecagent.com/release)]
 - **Luminary Cloud: Physics AI Factory for Real-Time Engineering Simulation** — Delivers GPU-accelerated physics simulation for real-time engineering design exploration. *Luminary Cloud, Technical Platform 2024*.
-- **Mint Modeler** — Generates and revises 3D GLB assets from prompts or images via web workspace, REST API (`https://api.mint.gg/openapi.json`), hosted remote MCP server (`https://mcp.mint.gg/mcp`), and Blender add-on, alongside an 8,573+ free CC0 1.0 3D model library. *Mint, Technical Platform 2026*. [[Product](https://mint.gg/)] [[Docs](https://docs.mint.gg)] [[Catalog](https://mint.gg/free-3d-models)]
+- **Mint Modeler** — Generates 3D assets from text or images and exports GLB files. Supports web, REST API and MCP workflows, with a Blender add-on for importing finished models. *Mint, Technical Platform 2026*. [[Product](https://mint.gg/)] [[Docs](https://docs.mint.gg/)] [[Catalog](https://mint.gg/free-3d-models)]
 
 ### Open-Source Tools and Frameworks
 
@@ -1038,7 +1038,7 @@ This repository intentionally separates three denominators:
 
 | Denominator | Current Count | Source |
 |---|---:|---|
-| Markdown catalog entries | 660 | `README.md` list entries |
+| Markdown catalog entries | 663 | `README.md` list entries |
 | Deduplicated registry records | 690 | `research/papers/*.jsonl` |
 | Registry records dated 2024-2026 | 548 | `research/papers/*.jsonl` |
 
