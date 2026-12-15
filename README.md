@@ -1,7 +1,7 @@
 <!--
 repo: awesome-ai4cad
 scope: AI methods for Computer-Aided Design (2018-2026)
-catalog_entries: 661
+catalog_entries: 662
 deduplicated_registry_records: 690
 registry_records_2024_2026: 548
 entry_format: "Markdown list item with title, authors, venue/year, and a source link; arXiv links use the identifier as label"
@@ -12,7 +12,7 @@ validation: "python3 scripts/validate_catalog.py"
 
 > A curated catalog of papers, datasets, and resources on AI for Computer-Aided Design.
 
-![Catalog](https://img.shields.io/badge/Catalog-661_entries-blue)
+![Catalog](https://img.shields.io/badge/Catalog-662_entries-blue)
 ![Registry](https://img.shields.io/badge/Registry-690_unique_records-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
@@ -932,7 +932,8 @@ Major datasets and benchmarks used across the AI for CAD research community.
 
 ### AI-Native CAD Platforms
 
-- **MST AI Engineer** — Generates native, editable SOLIDWORKS 3D assemblies from P&ID gas-line diagrams using PDM-approved parts and customer equipment rules, plus a public browser workbench for deterministic 2D DXF/DWG-to-B-rep STEP reconstruction with OpenCASCADE HLR verification, library-bound STEP assemblies, and 2D drawing revision diff. *MST, Technical Platform 2026*. [[Product](https://mst-us.ai/?source=awesome-ai4cad)] [[Workbench](https://app.mst-us.ai/2d-to-3d)]
+- **TypePart** — Text-to-CAD web tool for functional 3D-printable parts in which a language model writes a parametric part specification (not code), an OpenCascade kernel builds the B-rep solid, and the finished solid is measured against the requested dimensions with each requirement marked as checked or not checked; exports STL and STEP; generated parts require human review. *TypePart, Technical Platform 2026*. [[Product](https://typepart.com/)]
+- **MST AI Engineer** — Builds editable SOLIDWORKS assemblies from P&IDs, approved parts and equipment rules for semiconductor gas systems, and offers a cloud workbench for reconstructing STEP solids from orthographic DXF/DWG views, assembling library parts and comparing drawing revisions. *MST, Technical Platform 2026*. [[Product](https://mst-us.ai/?source=awesome-ai4cad)] [[Workbench](https://app.mst-us.ai/2d-to-3d)]
 - **ClassCAD.ai** — Connects agents through MCP, scripts, skills, and rendering to a headless CAD engine with parametric history, geometric checks, and plan-dependent STEP export. *AWV Informatik, Technical Platform 2026*. [[Product](https://classcad.ai/)] [[Project](https://github.com/awv-informatik/classcad-ai)]
 - **Motif Design: Agent-Native BIM Modeling** — Embeds agents in a collaborative BIM model for parametric content generation, model editing, and documentation, with team-mediated access. *Motif, Technical Platform 2026*. [[Product](https://motif.io/design/ai)] [[Access](https://help.motif.io/articles/5348679184-motif-design-what-it-is-and-how-to-get-access)]
 - **BIMLOGIQ Argus: CAD-to-MEP and Parametric Revit Modeling** — Builds connected Revit MEP networks from DWG/DXF drawings and automates room layouts with post-generation geometry and connectivity checks. *BIMLOGIQ, Technical Platform 2026*. [[Product](https://bimlogiq.com/whats-new/september-2026)]
@@ -950,7 +951,7 @@ Major datasets and benchmarks used across the AI for CAD research community.
 
 ### Open-Source Tools and Frameworks
 
-- **MST Mechanical Design Tools** — MIT-licensed browser toolset for engineering drawing-to-BOM OCR extraction, BOM revision comparison, title block registers, P&ID tag reconciliation, and BOM-to-model handoff checks with synthetic lab datasets. *MST Singapore, GitHub 2026*. [[Project](https://github.com/mst-sg/mechanical-design-tools)] [[Live](https://mst-us.ai/tools/)]
+- **MST Mechanical Design Tools** — Provides MIT-licensed browser tools for extracting parts tables and title blocks from drawings, comparing BOM revisions and checking P&ID tags, with a companion web tool that matches BOM entries to model filenames and revisions. *MST Singapore, GitHub 2026*. [[Project](https://github.com/mst-sg/mechanical-design-tools)] [[Live](https://mst-us.ai/tools/)]
 - **mesh2cad** — Converts STL meshes of simple mechanical parts into editable parametric CadQuery, OpenSCAD, and FreeCAD code with STEP export, a CLI, and an MCP server. *Emir Mrkaljevic, GitHub 2026*. [[Project](https://github.com/emirmrkaljevic/mesh2cad)]
 - **agentcad (jdilla1277)** — Provides a local build123d CLI and MCP server with STEP export, rendering, geometry metrics, validation, and version comparison. *James Dillard, GitHub 2026*. [[Project](https://github.com/jdilla1277/agentcad)]
 - **AgentCAD (n3r)** — Offers agent-first build123d modeling, validated assemblies, structured execution feedback, a browser UI, and an MCP interface. *n3r contributors, GitHub 2026*. [[Project](https://github.com/n3r/AgentCAD)]
@@ -1038,7 +1039,7 @@ This repository intentionally separates three denominators:
 
 | Denominator | Current Count | Source |
 |---|---:|---|
-| Markdown catalog entries | 660 | `README.md` list entries |
+| Markdown catalog entries | 662 | `README.md` list entries |
 | Deduplicated registry records | 690 | `research/papers/*.jsonl` |
 | Registry records dated 2024-2026 | 548 | `research/papers/*.jsonl` |
 
