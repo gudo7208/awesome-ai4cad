@@ -952,7 +952,7 @@ Major datasets and benchmarks used across the AI for CAD research community.
 
 ### Open-Source Tools and Frameworks
 
-- **CADground** — Gives AI agents a virtual drone and tools to inspect and measure real-world scans, reconstruct editable CAD geometry, and export STEP models. *Optelos and Flatlogic, GitHub 2026*. [[Project](https://github.com/flatlogic/cadground)]
+- **CADground** — Provides a GPL-3.0-only workspace where users connect their own AI agent for local use to measure 3D scans, reconstruct editable CAD geometry, and export STEP models. *Optelos and Flatlogic, GitHub 2026*. [[Project](https://github.com/flatlogic/cadground)]
 - **MST Mechanical Design Tools** — Provides MIT-licensed browser tools for extracting parts tables and title blocks from drawings, comparing BOM revisions and checking P&ID tags, with a companion web tool that matches BOM entries to model filenames and revisions. *MST Singapore, GitHub 2026*. [[Project](https://github.com/mst-sg/mechanical-design-tools)] [[Live](https://mst-us.ai/tools/)]
 - **mesh2cad** — Converts STL meshes of simple mechanical parts into editable parametric CadQuery, OpenSCAD, and FreeCAD code with STEP export, a CLI, and an MCP server. *Emir Mrkaljevic, GitHub 2026*. [[Project](https://github.com/emirmrkaljevic/mesh2cad)]
 - **agentcad (jdilla1277)** — Provides a local build123d CLI and MCP server with STEP export, rendering, geometry metrics, validation, and version comparison. *James Dillard, GitHub 2026*. [[Project](https://github.com/jdilla1277/agentcad)]
