@@ -949,6 +949,7 @@ Major datasets and benchmarks used across the AI for CAD research community.
 - **MecAgent V2: AI Copilot for Mechanical CAD Software Automation** — Builds and edits native SOLIDWORKS feature trees from specifications or STEP files, supports assembly-context work, and runs drawing tasks in the background. *MecAgent, Technical Platform 2026*. [[Product](https://mecagent.com/user-guide)] [[Release](https://mecagent.com/release)]
 - **Luminary Cloud: Physics AI Factory for Real-Time Engineering Simulation** — Delivers GPU-accelerated physics simulation for real-time engineering design exploration. *Luminary Cloud, Technical Platform 2024*.
 - **Mint Modeler** — Generates 3D assets from text or images and exports GLB files. Supports web, REST API and MCP workflows, with a Blender add-on for importing finished models. *Mint, Technical Platform 2026*. [[Product](https://mint.gg/)] [[Docs](https://docs.mint.gg/)] [[Catalog](https://mint.gg/free-3d-models)]
+- **[Sculta Studio](https://sculta.org/)** — Browser-based parametric 3D CAD workbench built on the open-source pure-Rust `sculta-3d` WebAssembly engine with free local STL/STEP/3MF/GLB export, AI-assisted script generation, and a Streamable HTTP MCP endpoint (`https://sculta.org/mcp`) for AI coding agents.
 
 ### Open-Source Tools and Frameworks
 
