@@ -1,7 +1,7 @@
 <!--
 repo: awesome-ai4cad
 scope: AI methods for Computer-Aided Design (2018-2026)
-catalog_entries: 663
+catalog_entries: 664
 deduplicated_registry_records: 690
 registry_records_2024_2026: 548
 entry_format: "Markdown list item with title, authors, venue/year, and a source link; arXiv links use the identifier as label"
@@ -12,7 +12,7 @@ validation: "python3 scripts/validate_catalog.py"
 
 > A curated catalog of papers, datasets, and resources on AI for Computer-Aided Design.
 
-![Catalog](https://img.shields.io/badge/Catalog-663_entries-blue)
+![Catalog](https://img.shields.io/badge/Catalog-664_entries-blue)
 ![Registry](https://img.shields.io/badge/Registry-690_unique_records-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
@@ -952,6 +952,7 @@ Major datasets and benchmarks used across the AI for CAD research community.
 
 ### Open-Source Tools and Frameworks
 
+- **itwalks** — Agent skill for small walking robots: a numpy-only part library writes closed STL solids with servo pockets and horn seats and checks moving parts for clashes, and a MuJoCo search finds and tests a gait for the same body; simulation only, no part printed yet. *abdumutalipabay0, GitHub 2026*. [[Project](https://github.com/abdumutalipabay0/itwalks)]
 - **MST Mechanical Design Tools** — Provides MIT-licensed browser tools for extracting parts tables and title blocks from drawings, comparing BOM revisions and checking P&ID tags, with a companion web tool that matches BOM entries to model filenames and revisions. *MST Singapore, GitHub 2026*. [[Project](https://github.com/mst-sg/mechanical-design-tools)] [[Live](https://mst-us.ai/tools/)]
 - **mesh2cad** — Converts STL meshes of simple mechanical parts into editable parametric CadQuery, OpenSCAD, and FreeCAD code with STEP export, a CLI, and an MCP server. *Emir Mrkaljevic, GitHub 2026*. [[Project](https://github.com/emirmrkaljevic/mesh2cad)]
 - **agentcad (jdilla1277)** — Provides a local build123d CLI and MCP server with STEP export, rendering, geometry metrics, validation, and version comparison. *James Dillard, GitHub 2026*. [[Project](https://github.com/jdilla1277/agentcad)]
@@ -1040,7 +1041,7 @@ This repository intentionally separates three denominators:
 
 | Denominator | Current Count | Source |
 |---|---:|---|
-| Markdown catalog entries | 663 | `README.md` list entries |
+| Markdown catalog entries | 664 | `README.md` list entries |
 | Deduplicated registry records | 690 | `research/papers/*.jsonl` |
 | Registry records dated 2024-2026 | 548 | `research/papers/*.jsonl` |
 
